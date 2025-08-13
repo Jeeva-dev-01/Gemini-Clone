@@ -1,0 +1,260 @@
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    width: 87vw;
+    /* 🔥 this ensures full width of remaining space */
+    background: white;
+
+    .mainstyle {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        width: 100%;
+        font-size: 25px;
+    }
+
+    .usericon {
+        height: 45PX;
+        width: 45px;
+        border-radius: 40px;
+        cursor: pointer;
+    }
+
+
+}
+
+.greetname {
+    margin: 50px 0px;
+    font-size: 50px;
+    color: #c4c7c5;
+    font-weight: 500;
+    line-height: 10px;
+    padding: 5px;
+
+    span {
+        background: -webkit-linear-gradient(16deg, #4b90ff, #ff5546);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+}
+
+.maincontainer {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.container {
+    margin-right: 0;
+    margin-left: 0;
+}
+
+.cards {
+    width: 400px;
+    word-spacing: 5px;
+    line-height: 30px;
+    display: flex;
+    height: 200px;
+    text-align: start;
+    background-color: #f0f4f9;
+    border-radius: 10px;
+    cursor: pointer;
+
+    p {
+        color: #585858;
+        font-size: 17px;
+    }
+
+    img {
+        height: 28px;
+        width: 28px;
+        display: flex;
+        align-self: end;
+
+    }
+
+    &:hover {
+        background-color: #dfe4ea;
+    }
+}
+
+.cardsholder {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+
+}
+
+.bottom {
+    position: relative;
+}
+
+.bottom {
+    position: absolute;
+    max-width: 1000px;
+    width: 100%;
+    bottom: 40PX;
+
+
+    img {
+        height: 20px;
+        width: 20px;
+        cursor: pointer;
+    }
+
+    .searchbox {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        background-color: #F0F4F9;
+        padding: 10px;
+        border-radius: 50px;
+
+    }
+
+    input {
+        border: none;
+        background-color: #f0f4f9;
+        width: 900px;
+        padding: 10px;
+        border-color: #F0F4F9;
+        outline: none;
+    }
+
+
+}
+
+.lastpara p {
+    position: relative;
+    top: 22px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.result {
+    padding: 0px 5%;
+    max-height: 70vh;
+    overflow-y: auto;
+
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    .resulttitle {
+        margin: 40px 0px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    img {
+        width: 50px;
+        border-radius: 50%;
+
+    }
+
+    .resultdata {
+        display: flex;
+        align-items: start;
+        gap: 20px;
+    }
+
+    .resultdisplaystyle {
+        line-height: 20px;
+        word-spacing: 5px;
+        font-size: 16px;
+        white-space: pre-wrap;
+        overflow-wrap: break-word;
+        text-align: left;
+        animation: fadeIn 0.5s ease-in-out;
+        background-color: #f9f9f9;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
+
+.loader {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    hr {
+        background-color: #f6f7f8;
+        background: linear-gradient(to right, #9ed7ff 0%, #ffffff 50%, #9ed7ff 100%);
+        background-size: 8000px 50px;
+        height: 20px;
+        animation: loader 2s linear infinite;
+        border: none;
+    }
+
+    @keyframes loader {
+        0% {
+            background-position: -800px 0px;
+        }
+
+        100% {
+            background-position: 800px 0px;
+        }
+    }
+
+}
+
+@media (max-width:600px) {
+
+    .cardsholder {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    input {
+        width: 100%;
+        max-width: 300px;
+
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+
+    }
+
+    .bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        bottom: 0;
+        top: 10px;
+
+    }
+
+    .lastpara {
+        max-width: 400px;
+    }
+
+    .greet {
+        text-align: center;
+        max-width: 600px;
+    }
+
+
+
+}

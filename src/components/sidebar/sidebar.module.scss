@@ -1,0 +1,139 @@
+.sidebar {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    background-color: #f0f4f9;
+    padding: 25px 15px;
+    align-items: start;
+
+
+
+
+    .menuicon {
+        display: block;
+        cursor: pointer;
+        margin-left: 10px;
+    }
+
+    .newchat {
+        margin-top: 30px;
+        display: flex;
+        gap: 10px;
+        background-color: #e6eaf1;
+        align-items: center;
+        color: gray;
+        cursor: pointer;
+        font-size: 14px;
+        padding: 10px 15px;
+        border-radius: 50px;
+    }
+
+    .recent {
+        display: flex;
+        flex-direction: column;
+        width: 170px;
+    }
+
+    .recentheading {
+        margin-top: 30px;
+        margin-bottom: 10px;
+
+
+    }
+
+    .recententry {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px;
+        padding-right: 10px;
+        border-radius: 50px;
+        color: #282828;
+        cursor: pointer;
+        word-wrap: wrap;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 14px;
+        width: 200px;
+        animation: fadeIn 0.5s ease-in-out
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0px);
+        }
+    }
+
+    .recententry:hover {
+        background-color: #e2e6eb;
+    }
+
+    .bottom {
+        display: flex;
+        flex-direction: column;
+        margin-left: 10px;
+        margin-bottom: 25px;
+        gap: 14px;
+    }
+
+    .question {
+        display: flex;
+        gap: 10px;
+        padding-right: 40px;
+        border-radius: 50px;
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    .history {
+        display: flex;
+        gap: 10px;
+        padding: 10px;
+        padding-right: 40px;
+        border-radius: 50px;
+        cursor: pointer;
+    }
+
+    .setting {
+        display: flex;
+        gap: 10px;
+        padding: 10px;
+        padding-right: 40px;
+        border-radius: 50px;
+        cursor: pointer;
+    }
+
+    .question:hover {
+        background-color: #e2e6eb;
+
+    }
+
+    .history:hover {
+        background-color: #e2e6eb;
+    }
+
+    .setting:hover {
+        background-color: #e2e6eb;
+    }
+
+}
+
+.sidebar img {
+    width: 20px;
+}
+
+@media (max-width:600px) {
+    .sidebar {
+        display: none;
+
+    }
+}
